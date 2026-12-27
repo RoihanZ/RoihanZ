@@ -1,1 +1,1 @@
-<img src="https://ghstats.dev/api/card?username=RoihanZ&theme=tokyonight" alt="GitHub Stats Card" />
+[![GitHub Streak](https://streak-stats.demolab.com/?user=RoihanZ)](https://git.io/streak-stats)
